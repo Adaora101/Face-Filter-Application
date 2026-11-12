@@ -1,0 +1,5 @@
+load image or video 	OR for higher marks you can ask the user to upload video or if they want to use the camera
+ if you want to get higher mask cos you are probably gonna fail devops so try and pass this class
+
+for later submissions
+how are you gonna switch from filters, how are you gonna display the image/video with filter
